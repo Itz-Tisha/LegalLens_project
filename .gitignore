@@ -1,0 +1,23 @@
+
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+client/.env
+server/.env
+
+# Build files
+dist/
+build/
+
+# Uploaded documents
+server/uploads/
+
+# Logs
+*.log
+npm-debug.log*
